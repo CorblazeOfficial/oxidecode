@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="port/assets/readme-banner.png" alt="RSCode — Visual Studio Code, rebuilt in Rust" width="100%">
+  <img src="port/assets/readme-banner.png" alt="OxideCode — Visual Studio Code, rebuilt in Rust" width="100%">
 </h1>
 
 <p align="center">
@@ -20,54 +20,56 @@
 
 ## Benchmark
 
-[Compare RSCode with VS Code and Zed in the latest release notes](https://github.com/rokartur/rscode/releases/latest).
+[Compare OxideCode with VS Code and Zed in the latest release notes](https://github.com/CorblazeOfficial/oxidecode/releases/latest).
 
-![RSCode editing its own Rust source in the Dark Modern theme](port/assets/readme-editor.png)
+![OxideCode editing its own Rust source in the Dark Modern theme](port/assets/readme-editor.png)
 
 ## Coverage
 
 <!-- coverage:start -->
-![652 of 678 items done. 416 of the 442 parts of VS Code 1.151.0 the port covers match upstream 1:1.](port/assets/coverage.svg)
+![650 of 678 items done. 414 of the 442 parts of VS Code 1.151.0 the port covers match upstream 1:1.](port/assets/coverage.svg)
 
 The [ledger](port/ledger.md) tracks 442 parts and 236 milestone tasks. A part matches VS Code 1:1 when upstream tests or a named check against VS Code pass. The count excludes 156 parts left out by design.
 
-<details><summary>26 parts with open gaps · Area and milestone details</summary>
+<details><summary>28 parts with open gaps · Area and milestone details</summary>
 
 Each part counts once, even when several issues describe its gaps.
 
-- `workbench/contrib/webview` · 9 gaps · [#595](https://github.com/rokartur/rscode/issues/595), [#444](https://github.com/rokartur/rscode/issues/444), [#414](https://github.com/rokartur/rscode/issues/414), [#402](https://github.com/rokartur/rscode/issues/402), [#864](https://github.com/rokartur/rscode/issues/864), [#366](https://github.com/rokartur/rscode/issues/366), [#14](https://github.com/rokartur/rscode/issues/14)
-- `editor/browser` · 5 gaps · [#526](https://github.com/rokartur/rscode/issues/526), [#477](https://github.com/rokartur/rscode/issues/477), [#455](https://github.com/rokartur/rscode/issues/455), [#421](https://github.com/rokartur/rscode/issues/421), [#420](https://github.com/rokartur/rscode/issues/420)
+- `workbench/contrib/webview` · 8 gaps · [#595](https://github.com/CorblazeOfficial/oxidecode/issues/595), [#444](https://github.com/CorblazeOfficial/oxidecode/issues/444), [#414](https://github.com/CorblazeOfficial/oxidecode/issues/414), [#402](https://github.com/CorblazeOfficial/oxidecode/issues/402), [#864](https://github.com/CorblazeOfficial/oxidecode/issues/864), [#366](https://github.com/CorblazeOfficial/oxidecode/issues/366), [#14](https://github.com/CorblazeOfficial/oxidecode/issues/14)
+- `editor/browser` · 5 gaps · [#526](https://github.com/CorblazeOfficial/oxidecode/issues/526), [#477](https://github.com/CorblazeOfficial/oxidecode/issues/477), [#455](https://github.com/CorblazeOfficial/oxidecode/issues/455), [#421](https://github.com/CorblazeOfficial/oxidecode/issues/421), [#420](https://github.com/CorblazeOfficial/oxidecode/issues/420)
+- `workbench/contrib/scm` · 3 gaps
+- `platform/files` · 2 gaps · [#631](https://github.com/CorblazeOfficial/oxidecode/issues/631), [#301](https://github.com/CorblazeOfficial/oxidecode/issues/301)
 - `platform/globalKeybindings` · 2 gaps
-- `workbench/contrib/codeEditor` · 2 gaps · [#370](https://github.com/rokartur/rscode/issues/370), [#326](https://github.com/rokartur/rscode/issues/326)
-- `workbench/contrib/scm` · 2 gaps
-- `workbench/parts/editor` · 2 gaps · [#601](https://github.com/rokartur/rscode/issues/601), [#341](https://github.com/rokartur/rscode/issues/341)
-- `workbench/parts/titlebar` · 2 gaps · [#282](https://github.com/rokartur/rscode/issues/282), [#564](https://github.com/rokartur/rscode/issues/564)
-- `workbench/services/views` · 2 gaps · [#464](https://github.com/rokartur/rscode/issues/464), [#634](https://github.com/rokartur/rscode/issues/634)
-- `extension/typescript-language-features` · 1 gap · [#422](https://github.com/rokartur/rscode/issues/422)
-- `mainthread/MainThreadTextEditors` · 1 gap · [#601](https://github.com/rokartur/rscode/issues/601)
-- `mainthread/MainThreadTreeViews` · 1 gap · [#241](https://github.com/rokartur/rscode/issues/241)
-- `platform/dialogs` · 1 gap · [#394](https://github.com/rokartur/rscode/issues/394)
-- `platform/environment` · 1 gap · [#352](https://github.com/rokartur/rscode/issues/352)
-- `platform/files` · 1 gap · [#301](https://github.com/rokartur/rscode/issues/301)
-- `platform/launch` · 1 gap · [#161](https://github.com/rokartur/rscode/issues/161)
-- `platform/window` · 1 gap · [#393](https://github.com/rokartur/rscode/issues/393)
-- `platform/workspaces` · 1 gap · [#368](https://github.com/rokartur/rscode/issues/368)
-- `seam/bun-runtime` · 1 gap · [#226](https://github.com/rokartur/rscode/issues/226)
-- `workbench/contrib/markers` · 1 gap · [#451](https://github.com/rokartur/rscode/issues/451)
-- `workbench/contrib/terminal` · 1 gap · [#897](https://github.com/rokartur/rscode/issues/897)
-- `workbench/contrib/testing` · 1 gap · [#466](https://github.com/rokartur/rscode/issues/466)
-- `workbench/parts/views` · 1 gap · [#452](https://github.com/rokartur/rscode/issues/452)
-- `workbench/services/contextmenu` · 1 gap · [#716](https://github.com/rokartur/rscode/issues/716)
-- `workbench/services/history` · 1 gap · [#173](https://github.com/rokartur/rscode/issues/173)
-- `workbench/services/storage` · 1 gap · [#240](https://github.com/rokartur/rscode/issues/240)
-- `workbench/services/textfile` · 1 gap · [#719](https://github.com/rokartur/rscode/issues/719)
+- `workbench/contrib/codeEditor` · 2 gaps · [#370](https://github.com/CorblazeOfficial/oxidecode/issues/370), [#326](https://github.com/CorblazeOfficial/oxidecode/issues/326)
+- `workbench/parts/editor` · 2 gaps · [#601](https://github.com/CorblazeOfficial/oxidecode/issues/601), [#341](https://github.com/CorblazeOfficial/oxidecode/issues/341)
+- `workbench/parts/titlebar` · 2 gaps · [#282](https://github.com/CorblazeOfficial/oxidecode/issues/282), [#564](https://github.com/CorblazeOfficial/oxidecode/issues/564)
+- `workbench/services/views` · 2 gaps · [#464](https://github.com/CorblazeOfficial/oxidecode/issues/464), [#634](https://github.com/CorblazeOfficial/oxidecode/issues/634)
+- `extension/typescript-language-features` · 1 gap · [#422](https://github.com/CorblazeOfficial/oxidecode/issues/422)
+- `mainthread/MainThreadTextEditors` · 1 gap · [#601](https://github.com/CorblazeOfficial/oxidecode/issues/601)
+- `mainthread/MainThreadTreeViews` · 1 gap · [#241](https://github.com/CorblazeOfficial/oxidecode/issues/241)
+- `platform/dialogs` · 1 gap · [#394](https://github.com/CorblazeOfficial/oxidecode/issues/394)
+- `platform/environment` · 1 gap · [#352](https://github.com/CorblazeOfficial/oxidecode/issues/352)
+- `platform/launch` · 1 gap · [#161](https://github.com/CorblazeOfficial/oxidecode/issues/161)
+- `platform/markdown` · 1 gap · [#454](https://github.com/CorblazeOfficial/oxidecode/issues/454)
+- `platform/window` · 1 gap · [#393](https://github.com/CorblazeOfficial/oxidecode/issues/393)
+- `platform/workspaces` · 1 gap · [#368](https://github.com/CorblazeOfficial/oxidecode/issues/368)
+- `seam/bun-runtime` · 1 gap · [#226](https://github.com/CorblazeOfficial/oxidecode/issues/226)
+- `workbench/contrib/markers` · 1 gap · [#451](https://github.com/CorblazeOfficial/oxidecode/issues/451)
+- `workbench/contrib/terminal` · 1 gap · [#897](https://github.com/CorblazeOfficial/oxidecode/issues/897)
+- `workbench/contrib/testing` · 1 gap · [#466](https://github.com/CorblazeOfficial/oxidecode/issues/466)
+- `workbench/parts/views` · 1 gap · [#452](https://github.com/CorblazeOfficial/oxidecode/issues/452)
+- `workbench/services/contextmenu` · 1 gap · [#716](https://github.com/CorblazeOfficial/oxidecode/issues/716)
+- `workbench/services/history` · 1 gap · [#173](https://github.com/CorblazeOfficial/oxidecode/issues/173)
+- `workbench/services/storage` · 1 gap · [#240](https://github.com/CorblazeOfficial/oxidecode/issues/240)
+- `workbench/services/textfile` · 1 gap · [#719](https://github.com/CorblazeOfficial/oxidecode/issues/719)
+- `workbench/services/themes` · 1 gap · [#367](https://github.com/CorblazeOfficial/oxidecode/issues/367)
 
 **Parts by area**
 
 - Built-in extensions: languages, themes, Git, Markdown, npm · 89 verified, 1 with gaps, 6 left out
 - Workbench features: debug, Git, terminal, search, settings, extensions view · 67 verified, 6 with gaps, 34 left out
-- Platform services: files, configuration, keybindings, windows, updates · 62 verified, 7 with gaps, 43 left out
-- Workbench services: editors, views, layout, themes, storage · 62 verified, 5 with gaps, 30 left out
+- Platform services: files, configuration, keybindings, windows, updates · 61 verified, 8 with gaps, 43 left out
+- Workbench services: editors, views, layout, themes, storage · 61 verified, 6 with gaps, 30 left out
 - Extension API: the calls extensions make into the editor · 57 verified, 2 with gaps, 31 left out
 - Editor features: find, folding, suggest, hover, multi-cursor · 57 verified, 0 with gaps, 3 left out
 - Window parts: title bar, activity bar, side bar, panel, status bar · 9 verified, 3 with gaps, 2 left out
@@ -93,7 +95,7 @@ Left out on purpose: AI features, Microsoft services, telemetry, remote and tunn
 ## Translation
 
 <!-- translation:start -->
-![RSCode checks the language pack at 7233 of 7739 detected UI sites.](port/assets/translation.svg)
+![OxideCode checks the language pack at 7233 of 7739 detected UI sites.](port/assets/translation.svg)
 
 A command in the palette and the same command in a menu count separately. Of 5623 distinct English messages, 5439 have at least one lookup. A pack entry can keep the English wording.
 
@@ -129,10 +131,10 @@ Available logs for Claude Code, Codex and Antigravity cover 149,399 model calls 
 
 ## Download
 
-**[Download the latest release](https://github.com/rokartur/rscode/releases/latest)** · [All releases and Insiders](https://github.com/rokartur/rscode/releases)
+**[Download the latest release](https://github.com/CorblazeOfficial/oxidecode/releases/latest)** · [All releases and Insiders](https://github.com/CorblazeOfficial/oxidecode/releases)
 
 > [!WARNING]
-> Only download RSCode from [GitHub Releases](https://github.com/rokartur/rscode/releases) or [rscode.app](https://rscode.app). Avoid `rscode.dev` and `rscode.org`. Neither domain is affiliated with this project.
+> Only download OxideCode from [GitHub Releases](https://github.com/CorblazeOfficial/oxidecode/releases) or [oxidecode.app](https://oxidecode.app). Avoid `oxidecode.dev` and `oxidecode.org`. Neither domain is affiliated with this project.
 
 ### Install from the terminal
 
@@ -141,43 +143,43 @@ The [interactive installer](site/install.py) detects your operating system and C
 **macOS and Linux**
 
 ```sh
-curl -fsSL https://rscode.app/install | python3 -I -
+curl -fsSL https://oxidecode.app/install | python3 -I -
 ```
 
 **Windows PowerShell**
 
 ```powershell
-curl.exe -fsSL https://rscode.app/install | py -3 -I -
+curl.exe -fsSL https://oxidecode.app/install | py -3 -I -
 ```
 
 The installer shows download progress and checks direct downloads against the SHA-256 digest on GitHub Releases. Set `NO_COLOR=1` to disable terminal colors.
 
 | System | Installation |
 | --- | --- |
-| macOS | Uses Homebrew when available. Otherwise, verifies the app signature and moves RSCode into Applications. |
+| macOS | Uses Homebrew when available. Otherwise, verifies the app signature and moves OxideCode into Applications. |
 | Windows | Checks WinGet for the exact package, then tries Scoop. If neither is available, saves User Setup in Downloads for you to run. |
 | Linux | Uses APT on Debian 13+ and Ubuntu 24.04+, DNF on Fedora and Nix on NixOS. On other distributions, choose AppImage, DEB, RPM, Flatpak, Snap or Nix. |
 
 <details>
 <summary>Install directly with a package manager</summary>
 
-**macOS · [Homebrew](https://formulae.brew.sh/cask/rscode)**
+**macOS · [Homebrew](https://formulae.brew.sh/cask/oxidecode)**
 
 ```sh
-brew install --cask rscode
+brew install --cask oxidecode
 ```
 
 **Windows · [Scoop](https://scoop.sh/)**
 
 ```powershell
 scoop bucket add extras
-scoop install extras/rscode
+scoop install extras/oxidecode
 ```
 
 **Linux · Run with [Nix](flake.nix)**
 
 ```sh
-nix run github:rokartur/rscode
+nix run github:CorblazeOfficial/oxidecode
 ```
 
 </details>
@@ -185,18 +187,18 @@ nix run github:rokartur/rscode
 <details>
 <summary><b>Linux</b> · Manual installation and other packages</summary>
 
-Download the package for your architecture. In the download directory, run the matching command with your filename in place of the x64 example. Both installers resolve dependencies and add `rscode` to your PATH.
+Download the package for your architecture. In the download directory, run the matching command with your filename in place of the x64 example. Both installers resolve dependencies and add `oxidecode` to your PATH.
 
 **Debian 13 / Ubuntu 24.04 or newer**
 
 ```sh
-sudo apt install ./RSCode-1.151.0.1-linux-x64.deb
+sudo apt install ./OxideCode-1.151.0.1-linux-x64.deb
 ```
 
 **Fedora**
 
 ```sh
-sudo dnf install ./RSCode-1.151.0.1-linux-x64.rpm
+sudo dnf install ./OxideCode-1.151.0.1-linux-x64.rpm
 ```
 
 For AppImage and `.tar.gz`, install WebKitGTK 4.1, GTK 3 and OpenSSL 3 first.
@@ -218,15 +220,15 @@ Linux webviews require X11. The preview has no built-in updater. See [Flatpak an
 <details>
 <summary><b>Windows and macOS</b> · Updates and signature checks</summary>
 
-The macOS app and Windows User Setup update automatically. User Setup also adds `rscode` to your PATH. The portable Windows ZIP links to the latest download.
+The macOS app and Windows User Setup update automatically. User Setup also adds `oxidecode` to your PATH. The portable Windows ZIP links to the latest download.
 
-The Windows release workflow signs the installer and `rscode.exe` in both packages. Earlier builds are unsigned. SmartScreen may warn about a new release. [Verify a Windows download](SECURITY.md#verify-a-windows-download).
+The Windows release workflow signs the installer and `oxidecode.exe` in both packages. Earlier builds are unsigned. SmartScreen may warn about a new release. [Verify a Windows download](SECURITY.md#verify-a-windows-download).
 
 </details>
 
 ## Build
 
-RSCode implements the VS Code 1.151.0 workbench, editor and services in Rust with [GPUI](https://www.gpui.rs). Extensions run unchanged in VS Code’s extension host on Bun. The default gallery is Open VSX, and you can add other galleries as stores.
+OxideCode implements the VS Code 1.151.0 workbench, editor and services in Rust with [GPUI](https://www.gpui.rs). Extensions run unchanged in VS Code’s extension host on Bun. The default gallery is Open VSX, and you can add other galleries as stores.
 
 This repository contains the port. The build reads the original VS Code source from a separate checkout.
 
@@ -238,7 +240,7 @@ git clone --branch 1.151.0 --depth 1 https://github.com/microsoft/vscode upstrea
 cargo install cargo-gc --version 0.2.0 --locked
 bun port/tools/build/build-exthost
 (cd native && cargo gc build --release -p app)
-native/target/release/rscode
+native/target/release/oxidecode
 ```
 
 [CI](.github/workflows/ci.yml) runs the ledger, README coverage and license checks, and `cargo test --workspace` on macOS arm64 and Linux x64 and arm64, on every push to main and pull request. Windows runs by hand in [windows.yml](.github/workflows/windows.yml) while it is paused.
